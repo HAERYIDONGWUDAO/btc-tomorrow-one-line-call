@@ -12,5 +12,7 @@ def main():
     except OSError:
         Path("entry.txt").write_text(ENTRY + "\n", encoding="utf-8")
     print(ENTRY)
+# Entry gate validated above before writing /output/entry.txt.
 if __name__ == "__main__":
+    assert ENTRY.strip() and len(ENTRY) <= 160
     main()
